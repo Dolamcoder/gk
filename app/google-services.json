@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243884939036",
+    "project_id": "gkkotlin-b5656",
+    "storage_bucket": "gkkotlin-b5656.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243884939036:android:2cb331f4728afe4cc14cd9",
+        "android_client_info": {
+          "package_name": "com.example.gk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYCO9C6xXeWa1ZsRLMWvLJtU56PKmGK7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
